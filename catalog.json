@@ -1,0 +1,57 @@
+{
+  "theme": {
+    "graphite": "#171c1c",
+    "emerald": "#087d53",
+    "mint": "#5fe5aa",
+    "surface": "#f0f3f1",
+    "card": "#ffffff",
+    "text": "#18231f"
+  },
+  "apps": [
+    {
+      "id": "simuplc",
+      "name": "SimuPLC",
+      "subtitle": "Simulador eléctrico",
+      "description": "Diseña y simula circuitos eléctricos y sistemas de control.",
+      "details": "Practica lógica cableada, control de motores y automatización.",
+      "categories": [
+        "Electricidad industrial",
+        "Automatización"
+      ],
+      "version": "",
+      "status": "Estable",
+      "published": true,
+      "image": "https://escuelapasir.com/img/simuplc_01.jpeg",
+      "gallery": [
+        "https://escuelapasir.com/img/simuplc_01.jpeg",
+        "https://escuelapasir.com/img/simuplc_02.jpeg",
+        "https://escuelapasir.com/img/simuplc_03.jpeg",
+        "https://escuelapasir.com/img/simuplc_04.jpg",
+        "https://escuelapasir.com/img/simuplc_05.jpg",
+        "https://escuelapasir.com/img/simuplc_06.jpg",
+        "https://escuelapasir.com/img/simuplc_07.jpg"
+      ],
+      "video": "",
+      "price": "",
+      "requirements": "",
+      "notes": "Las compras de Google Play corresponden a Android. iPhone y Windows disponen de instalación web.",
+      "channels": [
+        {
+          "type": "Google Play",
+          "state": "Disponible",
+          "url": "https://play.google.com/store/apps/details?id=com.pasir.simuplc"
+        },
+        {
+          "type": "PWA iPhone",
+          "state": "Disponible",
+          "url": "https://app.escuelapasir.com/instalariphone"
+        },
+        {
+          "type": "PWA Windows",
+          "state": "Disponible",
+          "url": "https://app.escuelapasir.com/instalarwindows"
+        }
+      ]
+    }
+  ]
+}
