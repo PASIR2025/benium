@@ -1,11 +1,11 @@
 {
   "theme": {
-    "graphite": "#171c1c",
-    "emerald": "#087d53",
-    "mint": "#5fe5aa",
-    "surface": "#f0f3f1",
+    "graphite": "#211d19",
+    "emerald": "#b84a13",
+    "mint": "#ffb36b",
+    "surface": "#f5f1ec",
     "card": "#ffffff",
-    "text": "#18231f"
+    "text": "#28231e"
   },
   "apps": [
     {
